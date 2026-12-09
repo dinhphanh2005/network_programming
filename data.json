@@ -1,0 +1,9 @@
+{
+  "lop": "CNTT4",
+  "si_so": 3,
+  "sinh_vien": [
+    {"id": "SV01", "ten": "dp", "diem": 8.5},
+    {"id": "SV02", "ten": "An", "diem": 7.0},
+    {"id": "SV03", "ten": "Binh", "diem": 9.0}
+  ]
+}
