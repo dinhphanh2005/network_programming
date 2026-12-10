@@ -1,0 +1,12 @@
+{
+    "devices": [
+        {"id":"TB01", "name":"Router-A", "type":"router",
+        "ip":"192.168.1.1", "status":"online"},
+        {"id":"TB02", "name":"Switch-A", "type":"switch",
+        "ip":"192.168.1.2", "status":"online"},
+        {"id":"TB03", "name":"Web-Server", "type":"server",
+        "ip":"192.168.1.10", "status":"offline"},
+        {"id":"TB04", "name":"Router-B", "type":"router",
+        "ip":"192.168.1.3", "status":"online"}
+    ]
+}
