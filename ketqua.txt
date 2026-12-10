@@ -1,0 +1,9 @@
+===== BAO CAO KIEM TRA =====
+Thoi diem: 2026-12-10 14:38:13
+Host: localhost | Port: 8000 | URL: http://127.0.0.1:8000/
+DNS IPv4: 127.0.0.1
+DNS IPv6: ::1
+TCP 8000: ket noi thanh cong (0.5 ms)
+HTTP status: 200
+HTTP Content-Type: text/html; charset=utf-8
+HTTP thoi gian: 22.2 ms
